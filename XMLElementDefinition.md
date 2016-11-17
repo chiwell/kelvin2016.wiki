@@ -19,7 +19,7 @@ description | localized description
 <info name="01_000001" type="Sticker" uuid="01_000001" thumb="01_000001_t.png" description="01_000001" >
 	<locale lang="en" name="English name" thumb="" description="English description" />
 	<locale lang="ko" name="Korean name" thumb="" description="Korean description" />
-	<locale lang="zh" name="ä¸­æ–‡åå­—" thumb="" description="ä¸­æ–‡æè¿°" />
+	<locale lang="zh" name="中文名字" thumb="" description="中文描述" />
 </info> 
 
 ``` 
@@ -31,7 +31,7 @@ type | defined in [DecorationType](/documents/content_config/TypeDefinition.md)
 ####StickerTransformInfo
 
 ``` 
-<transformInfo rotation=â€œ0.0" centerOffset=â€œ100, -100â€œ baseScale="80" maxSize=â€œ100" />
+<transformInfo rotation=“0.0" centerOffset=“100, -100“ baseScale="80" maxSize=“100" />
 
 ``` 
 
@@ -58,10 +58,10 @@ color | the text color string representation, composite by ARGB(alpha, red, gree
 ####BubbleInfo
 
 ``` 
-<bubbleInfo frame=â€œ0,0,100,30â€ font="" text="text" color=â€œ#ff0000ffâ€ direction=â€œRightâ€ >
+<bubbleInfo frame=“0,0,100,30” font="" text="text" color=“#ff0000ff” direction=“Right” >
 	<locale lang="en" font="Helvetica" text="WTF!" color="#000000ff" />
-	<locale lang="ko" font="Helvetica" text="ì—ë¼ì´" color="#000000ff" />
-	<locale lang="zh" font="Helvetica" text="æˆ‘äº†ä¸ªåŽ»ï¼!" color="#000000ff" />
+	<locale lang="ko" font="Helvetica" text="에라이" color="#000000ff" />
+	<locale lang="zh" font="Helvetica" text="我了个去！!" color="#000000ff" />
 </bubbleInfo>
 
 ``` 
@@ -84,7 +84,7 @@ direction | the bubble anchor direction, please reference [BubbleDirection](/doc
 horizontalAlign | foreground align horizontally, defined in [HorizontalAlign](/documents/content_config/TypeDefinition.md)
 verticalAlign | foreground align vertically, defined in [VerticalAlign](/documents/content_config/TypeDefinition.md)
 margin | margin value to the edge
-scaleMode | describe how to scale content to fit itâ€™s frame, defined in [ScaleMode](/documents/content_config/TypeDefinition.md)
+scaleMode | describe how to scale content to fit it’s frame, defined in [ScaleMode](/documents/content_config/TypeDefinition.md)
 
 
 ####ExpressionTriggerInfo
@@ -96,7 +96,7 @@ scaleMode | describe how to scale content to fit itâ€™s frame, defined in [
 ---|---
 type | identify what type of triggle it is, here need to **Expression**
 expression | means which expression will triggle to play the animation, defined in "ExpressionType"
-threshold | means the expression threshold value, if you set [ExpressionType](/documents/content_config/TypeDefinition.md) to â€œMouthAhâ€, 0.1, means little Ah, 1.0 means big mouth Ah
+threshold | means the expression threshold value, if you set [ExpressionType](/documents/content_config/TypeDefinition.md) to “MouthAh”, 0.1, means little Ah, 1.0 means big mouth Ah
 
 
 ####AngleTriggerInfo
@@ -114,14 +114,14 @@ threshold | means the face rotation threshold in degree, value from 0 to 18, (fo
 ####ThemeInfo
 
 ``` 
-<info name="theme" style="Cute" uuid="poof_01" thumb=â€œtheme_t.png" description="description" />
+<info name="theme" style="Cute" uuid="poof_01" thumb=“theme_t.png" description="description" />
 ``` 
  Attribute | Explanation 
 ---|---
-name | means the themeâ€™s name
-style | means the themeâ€™s type, for future use
-uuid | means the theme â€™s unique id 
-thumb | means the thumbnail image name, we may have â€œ@2xâ€ or â€œ@3xâ€, when we fill this value, no need contains â€œ@2xâ€ or â€œ@3xâ€
+name | means the theme’s name
+style | means the theme’s type, for future use
+uuid | means the theme ’s unique id 
+thumb | means the thumbnail image name, we may have “@2x” or “@3x”, when we fill this value, no need contains “@2x” or “@3x”
 description | means the description of this theme
 
 
